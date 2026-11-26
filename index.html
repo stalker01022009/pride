@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#141210">
+<meta name="description" content="Четыре семейные бани на дровах в Салавате. Хамам, тёплый бассейн, банный чан и мангальные зоны.">
+<title>PRIDE — Семейные бани в Салавате</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<style>
+:root{color-scheme:dark;--bg:#141210;--panel:#1f1b18;--ink:#f5efe6;--muted:#b8afa6;--gold:#f59e0b;--light-gold:#ffc476;--line:#3a3028}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;background:var(--bg);color:var(--ink);font:500 15px/1.65 Manrope,Arial,sans-serif}h1,h2,h3,.wordmark,.amount,.price strong{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;line-height:1}.wrap{width:min(1200px,calc(100% - 64px));margin-inline:auto}.muted,small{color:var(--muted)}.gold,.icon,.eyebrow{color:var(--light-gold)}.eyebrow{font-size:11px;font-weight:800;letter-spacing:.17em;text-transform:uppercase}.rule{display:inline-block;width:30px;height:1px;background:currentColor;vertical-align:middle;margin-right:10px}.section{padding-block:94px}.section h2{font-size:clamp(42px,6vw,70px);margin:.16em 0 .24em}.section-title{margin-bottom:32px}.section-title p{margin:0}.icon,svg.lucide{width:19px;height:19px;flex:none}.inline-icon{display:inline-flex;gap:9px;align-items:center}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:10px 19px;border:1px solid transparent;border-radius:7px;font-weight:800;font-size:13px;line-height:1.35;text-align:center;transition:background .2s,border-color .2s,color .2s}.primary{background:var(--gold);color:#201306}.primary:hover{background:#ffc271}.outline{border-color:#746050;background:#201a16b8;color:var(--ink)}.outline:hover{border-color:var(--light-gold);color:var(--light-gold)}:focus-visible{outline:2px solid #ffd598;outline-offset:4px}.site-header{position:sticky;top:0;z-index:10;background:#171310f5;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}.header-row{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;flex:none}.brand-mark{display:grid;place-items:center;width:37px;height:37px;border:1px solid #8d6235;border-radius:9px;color:var(--light-gold)}.brand-mark svg{width:22px;height:22px}.wordmark{font-size:29px;letter-spacing:.13em;display:block}.brand small{display:block;font-size:9px;white-space:nowrap}.nav,.header-actions{display:flex;align-items:center;gap:clamp(12px,1.6vw,25px);white-space:nowrap}.nav{font-size:12px;color:#d5cbc1}.nav a:hover,.phone:hover{color:var(--light-gold)}.hours{display:flex;align-items:center;gap:6px;font-size:10px;color:var(--light-gold)}.hours::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 9px var(--gold)}.phone{font-size:12px;font-weight:800}.menu-toggle,.mobile-nav{display:none}
+.hero{position:relative;isolation:isolate;background:#322319;overflow:hidden}.hero::after{position:absolute;inset:0;width:100%;height:100%;z-index:-1}.hero{background-image:var(--hero-photo,none);background-size:cover;background-position:center 58%}.hero::after{content:"";background:linear-gradient(90deg,#15110efc 0%,#15110ee8 27%,#15110e70 64%,#15110e24 100%),linear-gradient(0deg,#15110efc 0%,transparent 46%)}.hero-inner{min-height:625px;display:flex;flex-direction:column;justify-content:end;padding-top:95px}.hero h1{font-size:clamp(51px,7.25vw,100px);letter-spacing:-.039em;max-width:920px;margin:16px 0 20px}.hero h1 span{color:var(--light-gold)}.hero-copy{max-width:590px;color:#e0d4c7;font-size:clamp(14px,2vw,17px);margin:0}.hero-buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.trust{margin-top:69px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #f5efe631;padding:21px 0 25px;gap:12px;color:#e9ded0;font-size:12px;font-weight:700}.trust svg{color:var(--light-gold)}
+.catalog-grid,.calc,.contact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.card,.calc-controls,.calc-total,.amenity,.review,.map{background:var(--panel);border:1px solid var(--line);border-radius:13px;overflow:hidden}.photo{height:clamp(195px,24vw,298px);position:relative;overflow:hidden;background:#36291e}.photo img,.feature img{width:100%;height:100%;object-fit:cover;transition:transform .65s}.card:hover img,.feature:hover img{transform:scale(1.06)}.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#17120d6b,transparent 55%);pointer-events:none}.photo-label{position:absolute;z-index:1;left:16px;top:16px;padding:5px 10px;background:#18130fe8;border:1px solid #f5efe645;border-radius:5px;font-size:11px;font-weight:800}.photo-label.hit{background:var(--gold);color:#221508;border:0;left:auto;right:16px}.card{display:flex;flex-direction:column}.card-body{display:flex;flex-direction:column;flex:1;padding:24px}.card h3{font-size:clamp(29px,3.5vw,43px);margin:0 0 9px}.card p{margin:0 0 15px}.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0 0 22px}.tags li{font-size:11px;padding:4px 8px;background:#29221c;color:#e1cbb5;border-radius:4px}.card-bottom{margin-top:auto;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px}.price{white-space:nowrap;color:var(--light-gold)}.price strong{font-size:30px}.price small{font-size:11px}
+#calculator,#reviews{background:#191511;border-block:1px solid #30261e}.calc{grid-template-columns:1.25fr .85fr;align-items:stretch}.calc-controls,.calc-total{padding:30px}.calc-total{background:radial-gradient(ellipse at top right,#54341c,#241b14 65%);display:flex;flex-direction:column;justify-content:center}.calc-total p{margin:9px 0 20px}.amount{display:block;font-size:clamp(55px,7vw,88px);color:var(--light-gold);margin:9px 0 6px}.line-items{margin:0 0 22px;padding:14px 0;border-block:1px solid #5b412b;display:grid;gap:6px}.line-items div{display:flex;justify-content:space-between;gap:8px}.line-items dt,.line-items dd{margin:0;font-size:13px}.line-items dd{white-space:nowrap}.field-label,legend{display:block;font-weight:800;margin-bottom:8px;font-size:13px}.field{width:100%;background:#151210;border:1px solid #5c4b3b;border-radius:7px;color:var(--ink);padding:10px 12px;font:inherit;min-width:0;min-height:46px}fieldset{border:0;padding:0;margin:18px 0 0;min-width:0}.duration{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.duration label{cursor:pointer;position:relative}.duration input{position:absolute;opacity:0}.duration span{display:block;text-align:center;border:1px solid #574537;border-radius:5px;padding:6px 2px;color:var(--ink)}.duration input:checked+span{background:var(--gold);color:#201306;border-color:var(--gold);font-weight:800}.duration input:focus-visible+span{outline:2px solid #ffd598;outline-offset:2px}.addon{display:flex;align-items:center;justify-content:space-between;gap:9px;padding:9px 0;border-top:1px solid var(--line)}.addon label{display:flex;gap:8px;align-items:center;cursor:pointer;font-size:13px}.addon small{display:block;font-size:11px}.addon input[type=checkbox]{accent-color:var(--gold);width:17px;height:17px;flex:none}.counter{width:62px;padding:5px 7px;min-height:36px}.counter:disabled{opacity:.4}.amenities,.reviews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.amenity,.review{padding:22px}.amenity h3{font-size:28px;margin:13px 0 7px}.amenity p{margin:0;font-size:13px}.amenity .icon{width:24px;height:24px}.feature-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}.feature{margin:0;position:relative;height:200px;overflow:hidden;border-radius:12px;background:#36291e}.feature figcaption{position:absolute;inset:auto 0 0;padding:28px 16px 10px;background:linear-gradient(transparent,#15110eea);font-weight:800}.stars{color:var(--light-gold);letter-spacing:.13em}.review blockquote{margin:10px 0 16px;color:#e3d7c9}.source{display:inline-block;border:1px solid #554332;border-radius:5px;padding:3px 7px;font-size:11px;color:var(--muted)}.contact-grid{grid-template-columns:.85fr 1.15fr;align-items:center}.contact-grid address{font-style:normal;display:grid;gap:14px;margin-top:20px}.map{display:grid;place-items:center;text-align:center;min-height:290px;padding:20px;background:radial-gradient(ellipse,#201a13aa,#201a13ed),repeating-linear-gradient(28deg,#4b3e2c 0 2px,transparent 3px 43px),repeating-linear-gradient(113deg,#4b3e2c 0 3px,#29241a 4px 56px)}.map .pin{width:33px;height:33px;margin:0 auto 8px;color:var(--light-gold)}.map p{margin:4px 0 17px}.footer{border-top:1px solid var(--line);padding:24px 0}.footer .wrap{display:flex;justify-content:space-between;gap:18px;align-items:center}.footer small{text-align:right}
+dialog{position:fixed;inset:0;margin:auto;width:min(520px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;background:var(--panel);border:1px solid #6d4d30;border-radius:14px;color:var(--ink);padding:25px}dialog::backdrop{background:#0e0a08ca}body:has(dialog[open]){overflow:hidden}dialog h2{font-size:39px;margin:0 34px 10px 0}dialog p{margin:8px 0 14px}.close{position:absolute;top:12px;right:12px;padding:8px;border-radius:5px}.close:hover{background:#392a21}.booking-form{display:grid;gap:12px}.date-time{display:grid;grid-template-columns:1fr 1fr;gap:10px}.summary{margin:0!important;background:#312418;border:1px solid #65452c;padding:10px;border-radius:6px;color:#ffe4bf;font-size:13px}.form-note{font-size:12px;margin:0!important}[hidden]{display:none!important}.confirmation .icon{width:34px;height:34px;margin-bottom:10px}
+@media(max-width:1120px){.header-actions .hours{display:none}}@media(max-width:900px){.wrap{width:min(720px,calc(100% - 40px))}.nav{display:none}.menu-toggle{display:inline-grid;place-items:center;width:43px;height:43px;border:1px solid var(--line);border-radius:6px}.mobile-nav:not([hidden]){display:grid;padding:0 0 16px;gap:3px}.mobile-nav a{padding:9px 0}.hero-inner{min-height:590px}.section{padding-block:68px}.card-bottom{align-items:start;flex-direction:column}.card-bottom .btn{width:100%}}
+@media(max-width:640px){.wrap{width:calc(100% - 32px)}.header-row{min-height:66px;gap:8px}.header-actions{gap:6px}.header-actions .phone{display:none}.header-actions .btn{padding-inline:9px;min-height:40px;font-size:11px}.menu-toggle{width:36px;height:40px}.brand{gap:6px}.brand-mark{width:29px;height:32px}.wordmark{font-size:22px}.brand small{font-size:8px}.hero-inner{min-height:0;padding-top:84px}.hero::after{background:linear-gradient(90deg,#15110ee8,#15110e65),linear-gradient(0deg,#15110efb 0%,transparent 67%)}.hero h1{font-size:clamp(45px,10vw,66px)}.hero-buttons{margin-top:24px}.trust{margin-top:43px;grid-template-columns:repeat(2,minmax(0,1fr));font-size:10px;padding-bottom:18px}.section{padding-block:53px}.catalog-grid,.calc,.contact-grid,.reviews{grid-template-columns:1fr;gap:15px}.amenities{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.amenity{padding:13px}.amenity h3{font-size:23px}.amenity p{font-size:12px}.calc-controls,.calc-total,.card-body{padding:17px}.feature{height:125px}.feature figcaption{font-size:11px;padding-inline:8px}.map{min-height:210px}.footer small{font-size:10px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+button{font:inherit;color:inherit;cursor:pointer}a{color:inherit;text-decoration:none}.gold{color:var(--light-gold)}.menu-toggle,.close{background:transparent}.close{border:0}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.w-full{width:100%}
+.game-room{margin-top:18px;height:clamp(180px,36vw,360px)}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.gallery-card{display:block;width:100%;text-align:left;padding:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.gallery-card:disabled{cursor:default}
+.gallery-photo{display:block;aspect-ratio:4/3;overflow:hidden;background:#36291e}
+.gallery-photo img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.gallery-card:not(:disabled):hover img{transform:scale(1.05)}
+.gallery-caption{display:block;padding:11px 13px;font-size:13px;font-weight:800}
+.review-links{display:flex;flex-wrap:wrap;gap:10px}
+#lightbox{width:100%;max-width:none;height:100dvh;max-height:none;margin:0;border:0;border-radius:0;background:#100d0bed;padding:16px;overflow:auto}
+#lightbox[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:12px}
+.lightbox-close{justify-self:end}
+.lightbox-figure{display:grid;grid-template-rows:minmax(0,1fr) auto;justify-items:center;gap:8px;margin:0;min-height:0;text-align:center}
+#lightbox-photo{width:100%;height:100%;min-height:0;object-fit:contain}
+.lightbox-controls{display:flex;align-items:center;justify-content:center;gap:12px}
+@media(max-width:640px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.gallery-caption{font-size:11px;padding:8px}}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="#top" aria-label="PRIDE — на главную"><span class="brand-mark" aria-hidden="true"><i data-lucide="flame"></i></span><span><span class="wordmark">PRIDE</span><small>Семейные бани • Салават</small></span></a>
+    <nav class="nav" aria-label="Основная навигация"><a href="#baths">Бани и цены</a><a href="#calculator">Калькулятор</a><a href="#services">Услуги</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></nav>
+    <div class="header-actions">
+      <span class="hours">Круглосуточно 24/7</span>
+      <a class="phone" href="tel:+79872477070">+7 (987) 247-70-70</a>
+      <button class="btn primary" type="button" data-book="">Забронировать</button>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-nav"><i data-lucide="menu" aria-hidden="true"></i></button>
+    </div>
+  </div>
+  <nav class="wrap mobile-nav" id="mobile-nav" aria-label="Мобильная навигация" hidden><a href="#baths">Бани и цены</a><a href="#calculator">Калькулятор</a><a href="#services">Услуги</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a><a class="gold" href="tel:+79872477070">+7 (987) 247-70-70</a></nav>
+</header>
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+
+    <div class="wrap hero-inner">
+      <p class="eyebrow"><span class="rule"></span>Салават · Открыто 24/7</p>
+      <h1 id="hero-title">Семейный банный комплекс <span>PRIDE</span> в Салавате</h1>
+      <p class="hero-copy">4 двухэтажных деревянных сруба на дровах с системой «Второе дыхание», жарким хамамом, тёплым бассейном и мангальной зоной.</p>
+      <div class="hero-buttons"><a class="btn primary" href="#baths">Выбрать баню <i data-lucide="arrow-down-right" aria-hidden="true"></i></a><a class="btn outline" href="#calculator">Рассчитать стоимость</a></div>
+      <div class="trust"><span class="inline-icon"><i data-lucide="clock-3" aria-hidden="true"></i>Работаем 24/7</span><span class="inline-icon"><i data-lucide="house" aria-hidden="true"></i>4 отдельных сруба</span><span class="inline-icon"><i data-lucide="car-front" aria-hidden="true"></i>Своя парковка и мангал</span><span class="inline-icon"><i data-lucide="star" aria-hidden="true"></i>Рейтинг 4.6 на 2ГИС</span></div>
+    </div>
+  </section>
+  <section id="baths" class="section wrap" aria-labelledby="baths-title">
+    <div class="section-title"><p class="eyebrow"><span class="rule"></span>Бани и цены</p><h2 id="baths-title">Выберите свой сруб</h2></div>
+    <div class="catalog-grid" id="catalog"></div>
+  </section>
+  <section id="calculator" class="section" aria-labelledby="calc-title">
+    <div class="wrap">
+      <div class="section-title"><p class="eyebrow"><span class="rule"></span>Калькулятор</p><h2 id="calc-title">Рассчитайте стоимость</h2><p class="muted">Выберите сруб, время и всё, что хотите добавить к визиту.</p></div>
+      <div class="calc">
+        <form id="calculator-form" class="calc-controls">
+          <label class="field-label" for="calc-bath">Сруб</label><select class="field" id="calc-bath"></select>
+          <fieldset><legend>Продолжительность, ч</legend><div class="duration" id="duration"></div></fieldset>
+          <fieldset><legend>Дополнительно</legend>
+            <div class="addon"><label><input id="tub" type="checkbox"><span>Банный чан на улице <small>+2 500 ₽</small></span></label></div>
+            <div class="addon"><label><input id="brooms" type="checkbox"><span>Берёзовый или дубовый веник <small>+300 ₽ / шт.</small></span></label><input class="field counter" aria-label="Количество веников" id="broom-count" type="number" min="1" max="99" step="1" value="1" disabled></div>
+            <div class="addon"><label><input id="kits" type="checkbox"><span>Банный комплект <small>Полотенце, простыня, тапочки · +250 ₽ / чел.</small></span></label><input class="field counter" aria-label="Количество банных комплектов" id="kit-count" type="number" min="1" max="8" step="1" value="1" disabled></div>
+          </fieldset>
+        </form>
+        <div class="calc-total"><span class="eyebrow">Итого за визит</span><output aria-live="polite" class="amount" id="total" form="calculator-form"></output><p class="muted">Предварительный расчёт</p><dl class="line-items" id="breakdown"></dl><button class="btn primary w-full" type="button" data-book="estimate">Перейти к бронированию <i data-lucide="arrow-up-right" aria-hidden="true"></i></button></div>
+      </div>
+    </div>
+  </section>
+  <section id="services" class="section wrap" aria-labelledby="services-title">
+    <div class="section-title"><p class="eyebrow"><span class="rule"></span>Услуги</p><h2 id="services-title">Всё для отдыха</h2></div>
+    <div class="amenities">
+      <article class="amenity"><i class="icon" data-lucide="wind" aria-hidden="true"></i><h3>«Второе дыхание»</h3><p class="muted">Парная с вентиляционным клапаном для притока свежего воздуха.</p></article>
+      <article class="amenity"><i class="icon" data-lucide="gamepad-2" aria-hidden="true"></i><h3>Игровая на втором этаже</h3><p class="muted">Бильярд и аэрохоккей для отдыха между заходами.</p></article>
+      <article class="amenity"><i class="icon" data-lucide="flame" aria-hidden="true"></i><h3>Мангал и беседки</h3><p class="muted">Закрытая мангальная зона для обеда на свежем воздухе.</p></article>
+      <article class="amenity"><i class="icon" data-lucide="cooking-pot" aria-hidden="true"></i><h3>Кухня с техникой</h3><p class="muted">Чайник, микроволновка и холодильник.</p></article>
+      <article class="amenity"><i class="icon" data-lucide="leaf" aria-hidden="true"></i><h3>Банные принадлежности</h3><p class="muted">Веники, полотенца, простыни и тапочки можно взять на месте.</p></article>
+      <article class="amenity"><i class="icon" data-lucide="square-parking" aria-hidden="true"></i><h3>Своя парковка</h3><p class="muted">Охраняемая парковка у комплекса.</p></article>
+    </div>
+    <figure class="feature game-room"><img data-photo="billiards" alt="Бильярд в игровой зоне" hidden><figcaption>Игровая зона · Бильярд</figcaption></figure>
+  </section>
+  <section id="gallery" class="section wrap" aria-labelledby="gallery-title">
+    <div class="section-title"><h2 id="gallery-title">Фотогалерея комплекса</h2></div>
+    <div class="gallery-grid" id="gallery-grid"></div>
+  </section>
+  <section id="reviews" class="section" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="section-title"><p class="eyebrow"><span class="rule"></span>Отзывы</p><h2 id="reviews-title">Впечатления гостей</h2><p class="muted">Читайте отзывы гостей о комплексе на Яндекс Картах и в 2ГИС.</p></div>
+      <div class="review-links"><a class="btn outline" href="https://yandex.ru/maps/?text=Салават,+ул.+Нуриманова,+17Г" target="_blank" rel="noopener">Яндекс Карты ↗</a><a class="btn outline" href="https://2gis.ru/search/Салават,%20Нуриманова,%2017Г" target="_blank" rel="noopener">2ГИС ↗</a></div>
+    </div>
+  </section>
+  <section id="contacts" class="section wrap contact-grid" aria-labelledby="contacts-title">
+    <div><p class="eyebrow"><span class="rule"></span>Контакты</p><h2 id="contacts-title">Как добраться</h2>
+      <address><span class="inline-icon"><i class="icon" data-lucide="map-pin" aria-hidden="true"></i>г. Салават, ул. Нуриманова, 17Г</span><a class="inline-icon gold" href="tel:+79872477070"><i data-lucide="phone" aria-hidden="true"></i>+7 (987) 247-70-70</a><span class="inline-icon"><i class="icon" data-lucide="clock-3" aria-hidden="true"></i>Круглосуточно</span><a class="inline-icon gold" href="https://vk.com/club229958903" target="_blank" rel="noopener"><i data-lucide="arrow-up-right" aria-hidden="true"></i>PRIDE ВКонтакте</a></address>
+    </div>
+    <div class="map"><div><i class="pin" data-lucide="map-pin" aria-hidden="true"></i><strong>PRIDE · Салават</strong><p class="muted">ул. Нуриманова, 17Г</p><a class="btn primary" href="https://yandex.ru/maps/?text=Салават,+ул.+Нуриманова,+17Г" target="_blank" rel="noopener">Построить маршрут в Яндекс Картах <i data-lucide="navigation" aria-hidden="true"></i></a></div></div>
+  </section>
+</main>
+<footer class="footer"><div class="wrap"><a class="brand" href="#top"><span class="brand-mark"><i data-lucide="flame" aria-hidden="true"></i></span><span><span class="wordmark">PRIDE</span><small>Семейные бани • Салават</small></span></a><small>ул. Нуриманова, 17Г · Круглосуточно</small></div></footer>
+<dialog id="booking" aria-labelledby="booking-title">
+  <button class="close" type="button" aria-label="Закрыть окно"><i data-lucide="x" aria-hidden="true"></i><span class="sr-only">Закрыть</span></button>
+  <div id="booking-content">
+    <h2 id="booking-title">Бронирование сруба</h2>
+    <form class="booking-form" id="booking-form">
+      <p id="booking-summary" class="summary" hidden></p>
+      <label><span class="field-label">Имя</span><input class="field" name="guest" autocomplete="name" required maxlength="100" autofocus></label>
+      <label><span class="field-label">Телефон</span><input class="field" id="booking-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required></label>
+      <label><span class="field-label">Сруб</span><select class="field" id="booking-bath" required></select></label>
+      <div class="date-time"><label><span class="field-label">Дата визита</span><input class="field" id="visit-date" type="date" required></label><label><span class="field-label">Время в Салавате</span><input class="field" id="visit-time" type="time" required></label></div>
+      <p class="form-note muted">Администратор подтвердит доступность сруба и время визита по телефону.</p>
+      <button class="btn primary" type="submit">Проверить данные</button>
+    </form>
+  </div>
+  <div id="confirmation" class="confirmation" hidden>
+    <i class="icon" data-lucide="circle-check" aria-hidden="true"></i>
+    <h2 id="confirmation-title" tabindex="-1">Подтвердите визит по телефону</h2>
+    <p id="visit-summary"></p>
+    <a class="btn primary" href="tel:+79872477070">Позвонить администратору</a>
+  </div>
+</dialog>
+<dialog id="lightbox" aria-label="Фотогалерея комплекса">
+  <button class="lightbox-close btn outline" type="button" aria-label="Закрыть просмотр" autofocus>Закрыть <span aria-hidden="true">×</span></button>
+  <figure class="lightbox-figure"><img id="lightbox-photo" alt="" hidden><figcaption id="lightbox-caption" aria-live="polite"></figcaption></figure>
+  <div class="lightbox-controls">
+    <button class="btn outline" id="photo-prev" type="button">← Назад</button>
+    <span id="photo-position"></span>
+    <button class="btn outline" id="photo-next" type="button">Далее →</button>
+  </div>
+</dialog>
+<script>
+"use strict";
+const baths = [
+  {name:"Классика на дровах", rate:1200, capacity:8, photo:"banya1", alt:"Баня №1 «Классика на дровах»", description:"Русская парная на дровах, обливное ведро, кухня и игровая зона на втором этаже.", tags:["Второе дыхание","Обливное ведро","Кухня","Игровая","Мангал"]},
+  {name:"Семейный сруб", rate:1200, capacity:8, photo:"banya2", alt:"Баня №2 «Семейный сруб»", description:"Двухэтажный сруб с парной из массива дерева, аэрохоккеем, настольным футболом и зоной отдыха с ТВ и саундбаром.", tags:["Парная из массива","Аэрохоккей","Настольный футбол","ТВ и саундбар","Мангал"]},
+  {name:"Восточный Хамам", rate:1500, capacity:10, photo:"hamam", alt:"Турецкий хамам в бане №3", description:"Настоящий турецкий хамам и русская парная. Просторная комната отдыха, кухня и беседка с мангалом.", tags:["Турецкий хамам","Русская парная","Кухня","Беседка с мангалом"]},
+  {name:"Люкс с бассейном", rate:1800, capacity:12, photo:"pool", alt:"Крытый бассейн в помещении", description:"Новый просторный сруб с тёплым крытым бассейном, жаркой парной, большой обеденной зоной и мангалом.", tags:["Тёплый бассейн","Парная","Обеденная зона","Мангал"], hit:true}
+];
+const byId = id => document.getElementById(id);
+const rub = value => new Intl.NumberFormat("ru-RU").format(value) + " ₽";
+const title = (bath, index) => "Баня №" + (index + 1) + " «" + bath.name + "»";
+const calcBath = byId("calc-bath");
+const bookingBath = byId("booking-bath");
+const calcForm = byId("calculator-form");
+byId("catalog").innerHTML = baths.map((bath, index) => `
+  <article class="card">
+    <div class="photo">
+      <img data-photo="${bath.photo}" alt="${bath.alt}" hidden>
+      <span class="photo-label">Баня №${index + 1} · До ${bath.capacity} гостей</span>
+      ${bath.hit ? '<span class="photo-label hit">Хит · Новинка</span>' : ""}
+    </div>
+    <div class="card-body">
+      <h3>${bath.name}</h3><p class="muted">${bath.description}</p>
+      <ul class="tags" aria-label="Удобства">${bath.tags.map(tag => "<li>" + tag + "</li>").join("")}</ul>
+      <div class="card-bottom"><div class="price"><small>от</small> <strong>${rub(bath.rate)}</strong><small> / час</small></div><button class="btn outline" type="button" data-book="${index}">Забронировать этот сруб <i data-lucide="arrow-up-right" aria-hidden="true"></i></button></div>
+    </div>
+  </article>`).join("");
+baths.forEach((bath, index) => {
+  calcBath.add(new Option(title(bath, index) + " — " + rub(bath.rate) + "/час", index));
+  bookingBath.add(new Option(title(bath, index), index));
+});
+bookingBath.add(new Option("Выберите сруб", "", true, true), 0);
+bookingBath.options[0].disabled = true;
+byId("duration").innerHTML = Array.from({length:7}, (_, index) => {
+  const hours = index + 2;
+  return `<label><input type="radio" name="hours" value="${hours}" ${hours === 3 ? "checked" : ""}><span>${hours} ч</span></label>`;
+}).join("");
+const tub = byId("tub");
+const brooms = byId("brooms");
+const kits = byId("kits");
+const broomCount = byId("broom-count");
+const kitCount = byId("kit-count");
+function count(input) {
+  return Math.max(1, Math.min(Number(input.max), Math.trunc(input.valueAsNumber) || 1));
+}
+function calculate() {
+  const bath = baths[Number(calcBath.value)];
+  const hours = Number(calcForm.elements.hours.value);
+  const details = [[hours + " ч × " + rub(bath.rate), hours * bath.rate]];
+  if (tub.checked) details.push(["Банный чан", 2500]);
+  if (brooms.checked) details.push(["Веники × " + count(broomCount), 300 * count(broomCount)]);
+  if (kits.checked) details.push(["Комплекты × " + count(kitCount), 250 * count(kitCount)]);
+  return {details, total:details.reduce((sum, [, cost]) => sum + cost, 0)};
+}
+function updateCalculation() {
+  broomCount.disabled = !brooms.checked;
+  kitCount.disabled = !kits.checked;
+  kitCount.max = baths[Number(calcBath.value)].capacity;
+  if (kitCount.valueAsNumber > Number(kitCount.max)) kitCount.value = kitCount.max;
+  const {details, total} = calculate();
+  byId("total").value = rub(total);
+  byId("breakdown").innerHTML = details.map(([label, cost]) => "<div><dt>" + label + "</dt><dd>" + rub(cost) + "</dd></div>").join("");
+}
+calcForm.addEventListener("submit", event => event.preventDefault());
+calcForm.addEventListener("input", updateCalculation);
+calcForm.addEventListener("change", event => {
+  if (event.target === kitCount || event.target === broomCount) event.target.value = count(event.target);
+  updateCalculation();
+});
+updateCalculation();
+
+const menuButton = document.querySelector(".menu-toggle");
+const menu = byId("mobile-nav");
+function setMenu(open) {
+  menu.hidden = !open;
+  menuButton.setAttribute("aria-expanded", String(open));
+  menuButton.setAttribute("aria-label", open ? "Закрыть меню" : "Открыть меню");
+}
+menuButton.addEventListener("click", () => setMenu(menu.hidden));
+menu.addEventListener("click", event => { if (event.target.closest("a")) setMenu(false); });
+menu.addEventListener("keydown", event => {
+  if (event.key === "Escape") {
+    setMenu(false);
+    menuButton.focus();
+  }
+});
+matchMedia("(max-width:900px)").addEventListener("change", () => setMenu(false));
+
+const dialog = byId("booking");
+const bookingForm = byId("booking-form");
+const summary = byId("booking-summary");
+const phone = byId("booking-phone");
+const visitDate = byId("visit-date");
+const visitTime = byId("visit-time");
+const salavatClock = new Intl.DateTimeFormat("sv-SE", {timeZone:"Asia/Yekaterinburg", dateStyle:"short", timeStyle:"short"});
+let estimateBath = "";
+function salavatNow() {
+  return salavatClock.format(new Date()).split(" ");
+}
+function updateVisitLimits() {
+  const [date, time] = salavatNow();
+  visitDate.min = date;
+  visitTime.min = visitDate.value === date ? time : "";
+}
+visitDate.addEventListener("input", updateVisitLimits);
+function phoneDigits(value) {
+  const digits = value.replace(/\D/g, "");
+  return (/^\s*\+7/.test(value) || (digits.length >= 11 && /^[78]/.test(digits)) ? digits.slice(1) : digits).slice(0, 10);
+}
+function maskPhone(digits) {
+  if (!digits) return "";
+  let formatted = "+7 (" + digits.slice(0, 3);
+  if (digits.length > 3) formatted += ") " + digits.slice(3, 6);
+  if (digits.length > 6) formatted += "-" + digits.slice(6, 8);
+  if (digits.length > 8) formatted += "-" + digits.slice(8, 10);
+  return formatted;
+}
+phone.addEventListener("beforeinput", event => {
+  const position = phone.selectionStart;
+  if (event.inputType !== "deleteContentBackward" || position !== phone.selectionEnd || /\d/.test(phone.value[position - 1] || "")) return;
+  let digitPosition = position;
+  while (digitPosition > 4 && !/\d/.test(phone.value[digitPosition - 1])) digitPosition--;
+  if (digitPosition <= 4) return;
+  event.preventDefault();
+  phone.setRangeText("", digitPosition - 1, position, "end");
+  phone.dispatchEvent(new Event("input"));
+});
+phone.addEventListener("input", () => {
+  const digitsBeforeCaret = phoneDigits(phone.value.slice(0, phone.selectionStart)).length;
+  const digits = phoneDigits(phone.value);
+  phone.value = maskPhone(digits);
+  if (digitsBeforeCaret < digits.length) {
+    const caret = maskPhone(digits.slice(0, digitsBeforeCaret)).length || 4;
+    phone.setSelectionRange(caret, caret);
+  }
+  phone.setCustomValidity(digits.length === 10 ? "" : "Введите 10 цифр после +7.");
+});
+bookingBath.addEventListener("change", () => { summary.hidden = !estimateBath || bookingBath.value !== estimateBath; });
+document.querySelectorAll("[data-book]").forEach(button => button.addEventListener("click", () => {
+  setMenu(false);
+  bookingForm.reset();
+  phone.setCustomValidity("");
+  bookingForm.elements.guest.setCustomValidity("");
+  byId("booking-content").hidden = false;
+  byId("confirmation").hidden = true;
+  dialog.setAttribute("aria-labelledby", "booking-title");
+  const fromEstimate = button.dataset.book === "estimate";
+  estimateBath = fromEstimate ? calcBath.value : "";
+  bookingBath.value = fromEstimate ? estimateBath : button.dataset.book;
+  summary.hidden = !fromEstimate;
+  if (fromEstimate) {
+    const {details, total} = calculate();
+    summary.textContent = title(baths[Number(estimateBath)], Number(estimateBath)) + " · " + details.map(([label]) => label).join(" · ") + " · Итого " + rub(total);
+  }
+  updateVisitLimits();
+  dialog.showModal();
+}));
+const guest = bookingForm.elements.guest;
+guest.addEventListener("input", () => guest.setCustomValidity(""));
+bookingForm.addEventListener("submit", event => {
+  event.preventDefault();
+  updateVisitLimits();
+  guest.setCustomValidity(guest.value.trim() ? "" : "Введите имя.");
+  if (!bookingForm.reportValidity()) return;
+  byId("visit-summary").textContent = bookingBath.selectedOptions[0].text + " · " + visitDate.value.split("-").reverse().join(".") + " в " + visitTime.value + (summary.hidden ? "" : " · " + summary.textContent.split(" · ").at(-1));
+  byId("booking-content").hidden = true;
+  byId("confirmation").hidden = false;
+  dialog.setAttribute("aria-labelledby", "confirmation-title");
+  byId("confirmation-title").focus();
+});
+dialog.querySelector(".close").addEventListener("click", () => dialog.close());
+dialog.addEventListener("click", event => {
+  const box = dialog.getBoundingClientRect();
+  if (event.target === dialog && (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom)) dialog.close();
+});
+const photoExtensions = ["jpg", "jpeg", "png", "webp"];
+const photoPaths = new Map();
+function resolvePhoto(name) {
+  if (!photoPaths.has(name)) {
+    photoPaths.set(name, new Promise(resolve => {
+      const probe = new Image();
+      let index = 0;
+      function tryNext() {
+        if (index === photoExtensions.length) {
+          resolve(null);
+          return;
+        }
+        const path = "./" + name + "." + photoExtensions[index++];
+        probe.onload = () => resolve(path);
+        probe.onerror = tryNext;
+        probe.src = path;
+      }
+      tryNext();
+    }));
+  }
+  return photoPaths.get(name);
+}
+
+const photos = [
+  {name:"main", caption:"Банный комплекс PRIDE"},
+  ...baths.map((bath, index) => ({name:bath.photo, caption:title(bath, index)})),
+  {name:"billiards", caption:"Игровая зона с бильярдом"}
+];
+const gallery = byId("gallery-grid");
+const lightbox = byId("lightbox");
+const lightboxPhoto = byId("lightbox-photo");
+const lightboxCaption = byId("lightbox-caption");
+const photoPosition = byId("photo-position");
+const prevPhoto = byId("photo-prev");
+const nextPhoto = byId("photo-next");
+const availablePhotos = [];
+let activePhoto = 0;
+
+function showPhoto(index) {
+  activePhoto = (index + availablePhotos.length) % availablePhotos.length;
+  const {caption, path} = availablePhotos[activePhoto];
+  lightboxPhoto.src = path;
+  lightboxPhoto.hidden = false;
+  lightboxCaption.textContent = caption;
+  photoPosition.textContent = (activePhoto + 1) + " / " + availablePhotos.length;
+}
+
+resolvePhoto("main").then(path => {
+  if (path) document.querySelector(".hero").style.setProperty("--hero-photo", 'url("' + path + '")');
+});
+gallery.innerHTML = photos.map(({name, caption}, index) => `
+  <button class="gallery-card" type="button" data-gallery-index="${index}" aria-haspopup="dialog" disabled>
+    <span class="gallery-photo"><img data-photo="${name}" alt="" hidden></span>
+    <span class="gallery-caption">${caption}</span>
+  </button>`).join("");
+document.querySelectorAll("img[data-photo]").forEach(async image => {
+  const path = await resolvePhoto(image.dataset.photo);
+  if (!path) return;
+  image.src = path;
+  image.hidden = false;
+});
+Promise.all(photos.map(async (photo, index) => ({
+  ...photo, index, path:await resolvePhoto(photo.name)
+}))).then(results => {
+  availablePhotos.push(...results.filter(photo => photo.path));
+  availablePhotos.forEach(({index}, position) => {
+    const button = gallery.querySelector('[data-gallery-index="' + index + '"]');
+    button.disabled = false;
+    button.addEventListener("click", () => {
+      showPhoto(position);
+      lightbox.showModal();
+    });
+  });
+  prevPhoto.disabled = nextPhoto.disabled = availablePhotos.length < 2;
+});
+prevPhoto.addEventListener("click", () => showPhoto(activePhoto - 1));
+nextPhoto.addEventListener("click", () => showPhoto(activePhoto + 1));
+lightbox.querySelector(".lightbox-close").addEventListener("click", () => lightbox.close());
+lightbox.addEventListener("keydown", event => {
+  if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+    event.preventDefault();
+    showPhoto(activePhoto + (event.key === "ArrowLeft" ? -1 : 1));
+  }
+});
+window.addEventListener("DOMContentLoaded", () => window.lucide?.createIcons({attrs:{"aria-hidden":"true"}}));
+</script>
+</body>
+</html>
