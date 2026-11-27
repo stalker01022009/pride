@@ -1,16 +1,420 @@
-<!doctype html>
-<html lang="ru">
-<head>
-<meta charset="utf-8">
+<!DOCTYPE html>
+<html lang="ru"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#141210">
 <meta name="description" content="Четыре семейные бани на дровах в Салавате. Хамам, тёплый бассейн, банный чан и мангальные зоны.">
 <title>PRIDE — Семейные бани в Салавате</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com"></script>
-<script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<style>
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYpHtKgS4.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYrXtKgS4.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYpntKgS4.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYp3tKgS4.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtK.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYpHtKgS4.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYrXtKgS4.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYpntKgS4.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYp3tKgS4.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtK.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYpHtKgS4.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYrXtKgS4.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYpntKgS4.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYp3tKgS4.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtK.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggqxSuXd.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggOxSuXd.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggSxSuXd.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggixSuXd.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggmxSuXd.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSg.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggqxSuXd.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggOxSuXd.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggSxSuXd.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggixSuXd.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggmxSuXd.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSg.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggqxSuXd.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggOxSuXd.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggSxSuXd.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggixSuXd.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggmxSuXd.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSg.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggqxSuXd.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggOxSuXd.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggSxSuXd.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggixSuXd.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggmxSuXd.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSg.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggqxSuXd.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggOxSuXd.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggSxSuXd.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggixSuXd.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggmxSuXd.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSg.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+</style>
 <style>
 :root{color-scheme:dark;--bg:#141210;--panel:#1f1b18;--ink:#f5efe6;--muted:#b8afa6;--gold:#f59e0b;--light-gold:#ffc476;--line:#3a3028}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;background:var(--bg);color:var(--ink);font:500 15px/1.65 Manrope,Arial,sans-serif}h1,h2,h3,.wordmark,.amount,.price strong{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;line-height:1}.wrap{width:min(1200px,calc(100% - 64px));margin-inline:auto}.muted,small{color:var(--muted)}.gold,.icon,.eyebrow{color:var(--light-gold)}.eyebrow{font-size:11px;font-weight:800;letter-spacing:.17em;text-transform:uppercase}.rule{display:inline-block;width:30px;height:1px;background:currentColor;vertical-align:middle;margin-right:10px}.section{padding-block:94px}.section h2{font-size:clamp(42px,6vw,70px);margin:.16em 0 .24em}.section-title{margin-bottom:32px}.section-title p{margin:0}.icon,svg.lucide{width:19px;height:19px;flex:none}.inline-icon{display:inline-flex;gap:9px;align-items:center}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:10px 19px;border:1px solid transparent;border-radius:7px;font-weight:800;font-size:13px;line-height:1.35;text-align:center;transition:background .2s,border-color .2s,color .2s}.primary{background:var(--gold);color:#201306}.primary:hover{background:#ffc271}.outline{border-color:#746050;background:#201a16b8;color:var(--ink)}.outline:hover{border-color:var(--light-gold);color:var(--light-gold)}:focus-visible{outline:2px solid #ffd598;outline-offset:4px}.site-header{position:sticky;top:0;z-index:10;background:#171310f5;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}.header-row{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;flex:none}.brand-mark{display:grid;place-items:center;width:37px;height:37px;border:1px solid #8d6235;border-radius:9px;color:var(--light-gold)}.brand-mark svg{width:22px;height:22px}.wordmark{font-size:29px;letter-spacing:.13em;display:block}.brand small{display:block;font-size:9px;white-space:nowrap}.nav,.header-actions{display:flex;align-items:center;gap:clamp(12px,1.6vw,25px);white-space:nowrap}.nav{font-size:12px;color:#d5cbc1}.nav a:hover,.phone:hover{color:var(--light-gold)}.hours{display:flex;align-items:center;gap:6px;font-size:10px;color:var(--light-gold)}.hours::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 9px var(--gold)}.phone{font-size:12px;font-weight:800}.menu-toggle,.mobile-nav{display:none}
@@ -39,20 +443,58 @@ button{font:inherit;color:inherit;cursor:pointer}a{color:inherit;text-decoration
 .lightbox-controls{display:flex;align-items:center;justify-content:center;gap:12px}
 @media(max-width:640px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.gallery-caption{font-size:11px;padding:8px}}
 </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0, 0, 0, 0);white-space:nowrap;border-width:0}.w-full{width:100%}.outline{outline-style:solid}</style><style>.photo-open{width:100%;height:100%;padding:0;border:0;background:none;cursor:zoom-in}.photo::after,.photo-label{pointer-events:none}.photo-control,.photo-counter{position:absolute;z-index:2;background:#18130fd9;color:var(--ink);border-radius:5px}.photo-control{top:50%;transform:translateY(-50%);border:1px solid #ffffff45;width:36px;height:40px;font-size:24px;line-height:1}.photo-control.back{left:10px}.photo-control.forward{right:10px}.photo-counter{bottom:10px;right:12px;padding:3px 8px;font-size:11px}.photo-control,.photo-counter{opacity:0;transition:opacity .2s}.photo:hover .photo-control,.photo:hover .photo-counter,.photo:focus-within .photo-control,.photo:focus-within .photo-counter{opacity:1}@media(hover:none){.photo-control,.photo-counter{opacity:1}}#more-photos{margin-top:18px}.messengers{display:grid;gap:8px;margin-top:12px}.messengers svg{width:20px;height:20px}.whatsapp{background:#25d366;color:#102818}.telegram{background:#229ed9;color:#0a242f}.max{background:#6366f1;color:#111136}</style>
+<style>
+#booking {
+  box-sizing: border-box;
+  width: min(32rem, calc(100% - 2rem));
+  max-width: 32rem;
+  max-height: calc(100dvh - 2rem);
+  margin: auto;
+  padding: 1.5rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 1px solid rgb(255 255 255 / 15%);
+  border-radius: 1rem;
+  background: #1F1B18;
+}
+#booking::backdrop { padding: 1rem; }
+#booking-title { margin: 0 2rem 1rem 0; }
+#booking .booking-form { display: grid; gap: 1rem; }
+#booking .field-label { display: block; margin: 0 0 .375rem; }
+#booking .date-time > div { min-width: 0; }
+#booking .messengers { display: grid; gap: .625rem; margin: 0; padding-top: .5rem; }
+#booking .messengers button {
+  display: inline-flex; align-items: center; justify-content: center; gap: .625rem;
+  width: 100%; margin: 0; padding: .875rem 1rem; border-radius: .75rem;
+  font-weight: 600; transition: background-color .18s ease;
+}
+#booking .messengers svg { width: 1.25rem; height: 1.25rem; flex: none; }
+#booking .whatsapp { background: #25D366; color: #0c0a09; }
+#booking .whatsapp:hover { background: #20bd5a; }
+#booking .telegram { background: #229ED9; color: white; }
+#booking .telegram:hover { background: #1d8cc2; }
+#booking .max { background: #6366F1; color: white; }
+#booking .max:hover { background: #5558e6; }
+#request-status { margin: 0; padding: .75rem 1rem; border: 1px solid #ffffff26; border-radius: .75rem; background: #30271f; }
+#request-status:empty { display: none; }
+@media (min-width: 640px) { #booking { padding: 2rem; } }
+@media (max-width: 370px) { #booking .date-time { grid-template-columns: 1fr; } }
+</style>
 </head>
 <body>
 <header class="site-header">
   <div class="wrap header-row">
-    <a class="brand" href="#top" aria-label="PRIDE — на главную"><span class="brand-mark" aria-hidden="true"><i data-lucide="flame"></i></span><span><span class="wordmark">PRIDE</span><small>Семейные бани • Салават</small></span></a>
+    <a class="brand" href="#top" aria-label="PRIDE — на главную"><span class="brand-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="flame" aria-hidden="true" class="lucide lucide-flame"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg></span><span><span class="wordmark">PRIDE</span><small>Семейные бани • Салават</small></span></a>
     <nav class="nav" aria-label="Основная навигация"><a href="#baths">Бани и цены</a><a href="#calculator">Калькулятор</a><a href="#services">Услуги</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></nav>
     <div class="header-actions">
       <span class="hours">Круглосуточно 24/7</span>
       <a class="phone" href="tel:+79872477070">+7 (987) 247-70-70</a>
       <button class="btn primary" type="button" data-book="">Забронировать</button>
-      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-nav"><i data-lucide="menu" aria-hidden="true"></i></button>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-nav"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="menu" aria-hidden="true" class="lucide lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button>
     </div>
   </div>
-  <nav class="wrap mobile-nav" id="mobile-nav" aria-label="Мобильная навигация" hidden><a href="#baths">Бани и цены</a><a href="#calculator">Калькулятор</a><a href="#services">Услуги</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a><a class="gold" href="tel:+79872477070">+7 (987) 247-70-70</a></nav>
+  <nav class="wrap mobile-nav" id="mobile-nav" aria-label="Мобильная навигация" hidden=""><a href="#baths">Бани и цены</a><a href="#calculator">Калькулятор</a><a href="#services">Услуги</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a><a class="gold" href="tel:+79872477070">+7 (987) 247-70-70</a></nav>
 </header>
 <main id="top">
   <section class="hero" aria-labelledby="hero-title">
@@ -61,8 +503,8 @@ button{font:inherit;color:inherit;cursor:pointer}a{color:inherit;text-decoration
       <p class="eyebrow"><span class="rule"></span>Салават · Открыто 24/7</p>
       <h1 id="hero-title">Семейный банный комплекс <span>PRIDE</span> в Салавате</h1>
       <p class="hero-copy">4 двухэтажных деревянных сруба на дровах с системой «Второе дыхание», жарким хамамом, тёплым бассейном и мангальной зоной.</p>
-      <div class="hero-buttons"><a class="btn primary" href="#baths">Выбрать баню <i data-lucide="arrow-down-right" aria-hidden="true"></i></a><a class="btn outline" href="#calculator">Рассчитать стоимость</a></div>
-      <div class="trust"><span class="inline-icon"><i data-lucide="clock-3" aria-hidden="true"></i>Работаем 24/7</span><span class="inline-icon"><i data-lucide="house" aria-hidden="true"></i>4 отдельных сруба</span><span class="inline-icon"><i data-lucide="car-front" aria-hidden="true"></i>Своя парковка и мангал</span><span class="inline-icon"><i data-lucide="star" aria-hidden="true"></i>Рейтинг 4.6 на 2ГИС</span></div>
+      <div class="hero-buttons"><a class="btn primary" href="#baths">Выбрать баню <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-down-right" aria-hidden="true" class="lucide lucide-arrow-down-right"><path d="m7 7 10 10"></path><path d="M17 7v10H7"></path></svg></a><a class="btn outline" href="#calculator">Рассчитать стоимость</a></div>
+      <div class="trust"><span class="inline-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="clock-3" aria-hidden="true" class="lucide lucide-clock-3"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16.5 12"></polyline></svg>Работаем 24/7</span><span class="inline-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="house" aria-hidden="true" class="lucide lucide-house"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>4 отдельных сруба</span><span class="inline-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="car-front" aria-hidden="true" class="lucide lucide-car-front"><path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8"></path><path d="M7 14h.01"></path><path d="M17 14h.01"></path><rect width="18" height="8" x="3" y="10" rx="2"></rect><path d="M5 18v2"></path><path d="M19 18v2"></path></svg>Своя парковка и мангал</span><span class="inline-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="star" aria-hidden="true" class="lucide lucide-star"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>Рейтинг 4.6 на 2ГИС</span></div>
     </div>
   </section>
   <section id="baths" class="section wrap" aria-labelledby="baths-title">
@@ -78,68 +520,66 @@ button{font:inherit;color:inherit;cursor:pointer}a{color:inherit;text-decoration
           <fieldset><legend>Продолжительность, ч</legend><div class="duration" id="duration"></div></fieldset>
           <fieldset><legend>Дополнительно</legend>
             <div class="addon"><label><input id="tub" type="checkbox"><span>Банный чан на улице <small>+2 500 ₽</small></span></label></div>
-            <div class="addon"><label><input id="brooms" type="checkbox"><span>Берёзовый или дубовый веник <small>+300 ₽ / шт.</small></span></label><input class="field counter" aria-label="Количество веников" id="broom-count" type="number" min="1" max="99" step="1" value="1" disabled></div>
-            <div class="addon"><label><input id="kits" type="checkbox"><span>Банный комплект <small>Полотенце, простыня, тапочки · +250 ₽ / чел.</small></span></label><input class="field counter" aria-label="Количество банных комплектов" id="kit-count" type="number" min="1" max="8" step="1" value="1" disabled></div>
+            <div class="addon"><label><input id="brooms" type="checkbox"><span>Берёзовый или дубовый веник <small>+300 ₽ / шт.</small></span></label><input class="field counter" aria-label="Количество веников" id="broom-count" type="number" min="1" max="99" step="1" value="1" disabled=""></div>
+            <div class="addon"><label><input id="kits" type="checkbox"><span>Банный комплект <small>Полотенце, простыня, тапочки · +250 ₽ / чел.</small></span></label><input class="field counter" aria-label="Количество банных комплектов" id="kit-count" type="number" min="1" max="8" step="1" value="1" disabled=""></div>
           </fieldset>
         </form>
-        <div class="calc-total"><span class="eyebrow">Итого за визит</span><output aria-live="polite" class="amount" id="total" form="calculator-form"></output><p class="muted">Предварительный расчёт</p><dl class="line-items" id="breakdown"></dl><button class="btn primary w-full" type="button" data-book="estimate">Перейти к бронированию <i data-lucide="arrow-up-right" aria-hidden="true"></i></button></div>
+        <div class="calc-total"><span class="eyebrow">Итого за визит</span><output aria-live="polite" class="amount" id="total" form="calculator-form"></output><p class="muted">Предварительный расчёт</p><dl class="line-items" id="breakdown"></dl><button class="btn primary w-full" type="button" data-book="estimate">Перейти к бронированию <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" aria-hidden="true" class="lucide lucide-arrow-up-right"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></button></div>
       </div>
     </div>
   </section>
   <section id="services" class="section wrap" aria-labelledby="services-title">
     <div class="section-title"><p class="eyebrow"><span class="rule"></span>Услуги</p><h2 id="services-title">Всё для отдыха</h2></div>
     <div class="amenities">
-      <article class="amenity"><i class="icon" data-lucide="wind" aria-hidden="true"></i><h3>«Второе дыхание»</h3><p class="muted">Парная с вентиляционным клапаном для притока свежего воздуха.</p></article>
-      <article class="amenity"><i class="icon" data-lucide="gamepad-2" aria-hidden="true"></i><h3>Игровая на втором этаже</h3><p class="muted">Бильярд и аэрохоккей для отдыха между заходами.</p></article>
-      <article class="amenity"><i class="icon" data-lucide="flame" aria-hidden="true"></i><h3>Мангал и беседки</h3><p class="muted">Закрытая мангальная зона для обеда на свежем воздухе.</p></article>
-      <article class="amenity"><i class="icon" data-lucide="cooking-pot" aria-hidden="true"></i><h3>Кухня с техникой</h3><p class="muted">Чайник, микроволновка и холодильник.</p></article>
-      <article class="amenity"><i class="icon" data-lucide="leaf" aria-hidden="true"></i><h3>Банные принадлежности</h3><p class="muted">Веники, полотенца, простыни и тапочки можно взять на месте.</p></article>
-      <article class="amenity"><i class="icon" data-lucide="square-parking" aria-hidden="true"></i><h3>Своя парковка</h3><p class="muted">Охраняемая парковка у комплекса.</p></article>
+      <article class="amenity"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="wind" aria-hidden="true" class="lucide lucide-wind icon"><path d="M12.8 19.6A2 2 0 1 0 14 16H2"></path><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2"></path><path d="M9.8 4.4A2 2 0 1 1 11 8H2"></path></svg><h3>«Второе дыхание»</h3><p class="muted">Парная с вентиляционным клапаном для притока свежего воздуха.</p></article>
+      <article class="amenity"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="gamepad-2" aria-hidden="true" class="lucide lucide-gamepad-2 icon"><line x1="6" x2="10" y1="11" y2="11"></line><line x1="8" x2="8" y1="9" y2="13"></line><line x1="15" x2="15.01" y1="12" y2="12"></line><line x1="18" x2="18.01" y1="10" y2="10"></line><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"></path></svg><h3>Игровая на втором этаже</h3><p class="muted">Бильярд и аэрохоккей для отдыха между заходами.</p></article>
+      <article class="amenity"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="flame" aria-hidden="true" class="lucide lucide-flame icon"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg><h3>Мангал и беседки</h3><p class="muted">Закрытая мангальная зона для обеда на свежем воздухе.</p></article>
+      <article class="amenity"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="cooking-pot" aria-hidden="true" class="lucide lucide-cooking-pot icon"><path d="M2 12h20"></path><path d="M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"></path><path d="m4 8 16-4"></path><path d="m8.86 6.78-.45-1.81a2 2 0 0 1 1.45-2.43l1.94-.48a2 2 0 0 1 2.43 1.46l.45 1.8"></path></svg><h3>Кухня с техникой</h3><p class="muted">Чайник, микроволновка и холодильник.</p></article>
+      <article class="amenity"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="leaf" aria-hidden="true" class="lucide lucide-leaf icon"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path></svg><h3>Банные принадлежности</h3><p class="muted">Веники, полотенца, простыни и тапочки можно взять на месте.</p></article>
+      <article class="amenity"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="square-parking" aria-hidden="true" class="lucide lucide-square-parking icon"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M9 17V7h4a3 3 0 0 1 0 6H9"></path></svg><h3>Своя парковка</h3><p class="muted">Охраняемая парковка у комплекса.</p></article>
     </div>
-    <figure class="feature game-room"><img data-photo="billiards" alt="Бильярд в игровой зоне" hidden><figcaption>Игровая зона · Бильярд</figcaption></figure>
+    <figure class="feature game-room"><img data-photo="billiards" alt="Бильярд в игровой зоне" src="./billiards.jpg"><figcaption>Игровая зона · Бильярд</figcaption></figure>
   </section>
   <section id="gallery" class="section wrap" aria-labelledby="gallery-title">
     <div class="section-title"><h2 id="gallery-title">Фотогалерея комплекса</h2></div>
     <div class="gallery-grid" id="gallery-grid"></div>
+    <button class="btn outline" id="more-photos" type="button">Показать ещё фото</button>
   </section>
   <section id="reviews" class="section" aria-labelledby="reviews-title">
     <div class="wrap">
       <div class="section-title"><p class="eyebrow"><span class="rule"></span>Отзывы</p><h2 id="reviews-title">Впечатления гостей</h2><p class="muted">Читайте отзывы гостей о комплексе на Яндекс Картах и в 2ГИС.</p></div>
-      <div class="review-links"><a class="btn outline" href="https://yandex.ru/maps/?text=Салават,+ул.+Нуриманова,+17Г" target="_blank" rel="noopener">Яндекс Карты ↗</a><a class="btn outline" href="https://2gis.ru/search/Салават,%20Нуриманова,%2017Г" target="_blank" rel="noopener">2ГИС ↗</a></div>
+      <div class="review-links"><a class="btn outline" href="https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BB%D0%B0%D0%B2%D0%B0%D1%82,+%D1%83%D0%BB.+%D0%9D%D1%83%D1%80%D0%B8%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0,+17%D0%93" target="_blank" rel="noopener">Яндекс Карты ↗</a><a class="btn outline" href="https://2gis.ru/search/%D0%A1%D0%B0%D0%BB%D0%B0%D0%B2%D0%B0%D1%82,%20%D0%9D%D1%83%D1%80%D0%B8%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0,%2017%D0%93" target="_blank" rel="noopener">2ГИС ↗</a></div>
     </div>
   </section>
   <section id="contacts" class="section wrap contact-grid" aria-labelledby="contacts-title">
     <div><p class="eyebrow"><span class="rule"></span>Контакты</p><h2 id="contacts-title">Как добраться</h2>
-      <address><span class="inline-icon"><i class="icon" data-lucide="map-pin" aria-hidden="true"></i>г. Салават, ул. Нуриманова, 17Г</span><a class="inline-icon gold" href="tel:+79872477070"><i data-lucide="phone" aria-hidden="true"></i>+7 (987) 247-70-70</a><span class="inline-icon"><i class="icon" data-lucide="clock-3" aria-hidden="true"></i>Круглосуточно</span><a class="inline-icon gold" href="https://vk.com/club229958903" target="_blank" rel="noopener"><i data-lucide="arrow-up-right" aria-hidden="true"></i>PRIDE ВКонтакте</a></address>
+      <address><span class="inline-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="map-pin" aria-hidden="true" class="lucide lucide-map-pin icon"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>г. Салават, ул. Нуриманова, 17Г</span><a class="inline-icon gold" href="tel:+79872477070"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="phone" aria-hidden="true" class="lucide lucide-phone"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>+7 (987) 247-70-70</a><span class="inline-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="clock-3" aria-hidden="true" class="lucide lucide-clock-3 icon"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16.5 12"></polyline></svg>Круглосуточно</span><a class="inline-icon gold" href="https://vk.com/club229958903" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" aria-hidden="true" class="lucide lucide-arrow-up-right"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>PRIDE ВКонтакте</a></address>
     </div>
-    <div class="map"><div><i class="pin" data-lucide="map-pin" aria-hidden="true"></i><strong>PRIDE · Салават</strong><p class="muted">ул. Нуриманова, 17Г</p><a class="btn primary" href="https://yandex.ru/maps/?text=Салават,+ул.+Нуриманова,+17Г" target="_blank" rel="noopener">Построить маршрут в Яндекс Картах <i data-lucide="navigation" aria-hidden="true"></i></a></div></div>
+    <div class="map"><div><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="map-pin" aria-hidden="true" class="lucide lucide-map-pin pin"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg><strong>PRIDE · Салават</strong><p class="muted">ул. Нуриманова, 17Г</p><a class="btn primary" href="https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BB%D0%B0%D0%B2%D0%B0%D1%82,+%D1%83%D0%BB.+%D0%9D%D1%83%D1%80%D0%B8%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0,+17%D0%93" target="_blank" rel="noopener">Построить маршрут в Яндекс Картах <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="navigation" aria-hidden="true" class="lucide lucide-navigation"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg></a></div></div>
   </section>
 </main>
-<footer class="footer"><div class="wrap"><a class="brand" href="#top"><span class="brand-mark"><i data-lucide="flame" aria-hidden="true"></i></span><span><span class="wordmark">PRIDE</span><small>Семейные бани • Салават</small></span></a><small>ул. Нуриманова, 17Г · Круглосуточно</small></div></footer>
-<dialog id="booking" aria-labelledby="booking-title">
-  <button class="close" type="button" aria-label="Закрыть окно"><i data-lucide="x" aria-hidden="true"></i><span class="sr-only">Закрыть</span></button>
-  <div id="booking-content">
-    <h2 id="booking-title">Бронирование сруба</h2>
-    <form class="booking-form" id="booking-form">
-      <p id="booking-summary" class="summary" hidden></p>
-      <label><span class="field-label">Имя</span><input class="field" name="guest" autocomplete="name" required maxlength="100" autofocus></label>
-      <label><span class="field-label">Телефон</span><input class="field" id="booking-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required></label>
-      <label><span class="field-label">Сруб</span><select class="field" id="booking-bath" required></select></label>
-      <div class="date-time"><label><span class="field-label">Дата визита</span><input class="field" id="visit-date" type="date" required></label><label><span class="field-label">Время в Салавате</span><input class="field" id="visit-time" type="time" required></label></div>
-      <p class="form-note muted">Администратор подтвердит доступность сруба и время визита по телефону.</p>
-      <button class="btn primary" type="submit">Проверить данные</button>
-    </form>
-  </div>
-  <div id="confirmation" class="confirmation" hidden>
-    <i class="icon" data-lucide="circle-check" aria-hidden="true"></i>
-    <h2 id="confirmation-title" tabindex="-1">Подтвердите визит по телефону</h2>
-    <p id="visit-summary"></p>
-    <a class="btn primary" href="tel:+79872477070">Позвонить администратору</a>
-  </div>
+<footer class="footer"><div class="wrap"><a class="brand" href="#top"><span class="brand-mark"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="flame" aria-hidden="true" class="lucide lucide-flame"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg></span><span><span class="wordmark">PRIDE</span><small>Семейные бани • Салават</small></span></a><small>ул. Нуриманова, 17Г · Круглосуточно</small></div></footer>
+<dialog id="booking" class="bg-[#1F1B18] border border-white/15 rounded-2xl max-w-lg w-full p-6 sm:p-8" aria-labelledby="booking-title">
+  <button class="close" type="button" aria-label="Закрыть окно"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" aria-hidden="true" class="lucide lucide-x"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg><span class="sr-only">Закрыть</span></button>
+  <h2 id="booking-title">Бронирование сруба</h2>
+  <form class="booking-form space-y-4" id="booking-form">
+    <p id="booking-summary" class="summary" hidden></p>
+<div><label class="field-label block mb-1.5" for="booking-guest">Имя</label><input id="booking-guest" class="field" name="guest" autocomplete="name" required="" maxlength="100" autofocus=""></div>
+      <div><label class="field-label block mb-1.5" for="booking-phone">Телефон</label><input class="field" id="booking-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required=""></div>
+      <div><label class="field-label block mb-1.5" for="booking-bath">Сруб</label><select class="field" id="booking-bath" required=""></select></div>
+      <div class="date-time"><div><label class="field-label block mb-1.5" for="visit-date">Дата визита</label><input class="field" id="visit-date" type="date" required=""></div><div><label class="field-label block mb-1.5" for="visit-time">Время в Салавате</label><input class="field" id="visit-time" type="time" required=""></div></div>
+<div class="messengers space-y-2.5 pt-2">
+  <button type="submit" class="btn whatsapp bg-[#25D366] inline-flex items-center justify-center gap-2.5 hover:bg-[#20bd5a] text-stone-950 w-full py-3.5 px-4 rounded-xl font-semibold transition" value="whatsapp"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M12 2a9.9 9.9 0 0 0-8.5 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 1.8a8.2 8.2 0 1 1-4.2 15.3l-.3-.2-2.9.8.8-2.8-.2-.3A8.2 8.2 0 0 1 12 3.8Z"/><path d="M9.7 7.7c-.2-.5-.4-.5-.6-.5h-.5c-.3 0-.6.1-.8.4-.3.3-.9.9-.9 2.1s.9 2.5 1 2.6c.1.2 1.7 2.8 4.2 3.8 2.1.8 2.5.6 3 .5.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.2-.3-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8.9c-.2.2-.3.2-.6.1-.3-.1-1.1-.4-2-1.2-.7-.7-1.2-1.5-1.3-1.8-.1-.2 0-.4.1-.5l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.5-1.5Z"/></svg>Отправить в WhatsApp</button>
+  <button type="submit" class="btn telegram bg-[#229ED9] inline-flex items-center justify-center gap-2.5 hover:bg-[#1d8cc2] text-white w-full py-3.5 px-4 rounded-xl font-semibold transition" value="telegram"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M21.8 3.1c.4-.2.8.2.7.6l-3.3 16.1c-.1.6-.8.8-1.2.5l-5.2-3.9-2.5 2.4c-.3.3-.8.1-.8-.3l.4-4.6 8.4-7.6c.2-.2 0-.4-.2-.3L7.7 12.6l-4.8-1.5c-.5-.2-.5-.8 0-1l18.9-7Z"/></svg>Отправить в Telegram</button>
+  <button type="submit" class="btn max bg-[#6366F1] inline-flex items-center justify-center gap-2.5 hover:bg-[#5558e6] text-white w-full py-3.5 px-4 rounded-xl font-semibold transition" value="max"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 3a9 9 0 1 1 0 18c-1.7 0-3.2-.4-4.4-1.2L4 21l.8-3.8A9 9 0 0 1 12 3Z"/><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M8 15V9l4 3.6L16 9v6"/></svg>Отправить в MAX</button>
+</div>
+    <p id="request-status" role="status"></p>
+    <textarea class="field" aria-label="Текст заявки" id="copy-request" readonly hidden></textarea>
+  </form>
 </dialog>
 <dialog id="lightbox" aria-label="Фотогалерея комплекса">
-  <button class="lightbox-close btn outline" type="button" aria-label="Закрыть просмотр" autofocus>Закрыть <span aria-hidden="true">×</span></button>
-  <figure class="lightbox-figure"><img id="lightbox-photo" alt="" hidden><figcaption id="lightbox-caption" aria-live="polite"></figcaption></figure>
+  <button class="lightbox-close btn outline" type="button" aria-label="Закрыть просмотр" autofocus="">Закрыть <span aria-hidden="true">×</span></button>
+  <figure class="lightbox-figure"><img id="lightbox-photo" alt="" hidden=""><figcaption id="lightbox-caption" aria-live="polite"></figcaption></figure>
   <div class="lightbox-controls">
     <button class="btn outline" id="photo-prev" type="button">← Назад</button>
     <span id="photo-position"></span>
@@ -148,11 +588,16 @@ button{font:inherit;color:inherit;cursor:pointer}a{color:inherit;text-decoration
 </dialog>
 <script>
 "use strict";
+const BOOKING_CONFIG = {
+  phoneRaw: "79872477070",
+  telegramTarget: "+79872477070",
+  maxProfileUrl: "https://max.ru/" // Замените на прямую ссылку на чат PRIDE в MAX.
+};
 const baths = [
-  {name:"Классика на дровах", rate:1200, capacity:8, photo:"banya1", alt:"Баня №1 «Классика на дровах»", description:"Русская парная на дровах, обливное ведро, кухня и игровая зона на втором этаже.", tags:["Второе дыхание","Обливное ведро","Кухня","Игровая","Мангал"]},
-  {name:"Семейный сруб", rate:1200, capacity:8, photo:"banya2", alt:"Баня №2 «Семейный сруб»", description:"Двухэтажный сруб с парной из массива дерева, аэрохоккеем, настольным футболом и зоной отдыха с ТВ и саундбаром.", tags:["Парная из массива","Аэрохоккей","Настольный футбол","ТВ и саундбар","Мангал"]},
-  {name:"Восточный Хамам", rate:1500, capacity:10, photo:"hamam", alt:"Турецкий хамам в бане №3", description:"Настоящий турецкий хамам и русская парная. Просторная комната отдыха, кухня и беседка с мангалом.", tags:["Турецкий хамам","Русская парная","Кухня","Беседка с мангалом"]},
-  {name:"Люкс с бассейном", rate:1800, capacity:12, photo:"pool", alt:"Крытый бассейн в помещении", description:"Новый просторный сруб с тёплым крытым бассейном, жаркой парной, большой обеденной зоной и мангалом.", tags:["Тёплый бассейн","Парная","Обеденная зона","Мангал"], hit:true}
+  {name:"Классика на дровах", rate:2000, capacity:8, files:["1-11","1-26","1-18","1-22","1-23","1-8","1-12","1-13","1-14","1-1","1-2","1-3","1-5","1-6","1-9"], photo:"banya1", alt:"Баня №1 «Классика на дровах»", description:"Русская парная на дровах, обливное ведро, кухня и игровая зона на втором этаже.", tags:["Второе дыхание","Обливное ведро","Кухня","Игровая","Мангал"]},
+  {name:"Семейный сруб", rate:2000, capacity:8, files:["2-11","2-31","2-35","2-24","2-19","2-25","2-18","2-21","2-22","2-29","2-33","2-9","2-10","2-13","2-15","2-17","2-1","2-2","2-3","2-6","2-7"], photo:"banya2", alt:"Баня №2 «Семейный сруб»", description:"Двухэтажный сруб с парной из массива дерева, аэрохоккеем, настольным футболом и зоной отдыха с ТВ и саундбаром.", tags:["Парная из массива","Аэрохоккей","Настольный футбол","ТВ и саундбар","Мангал"]},
+  {name:"Люкс с Хамамом", rate:2500, capacity:10, files:["hamam","3-20","3-18","3-21","3-22","3-23","3-24","3-8","3-34","3-28","3-15","3-17","3-1","3-2","3-3","3-4","3-11","3-12"], photo:"hamam", alt:"Турецкий хамам в бане №3", description:"Настоящий турецкий хамам и русская парная. Просторная комната отдыха, кухня и беседка с мангалом.", tags:["Турецкий хамам","Русская парная","Кухня","Беседка с мангалом"]},
+  {name:"Люкс с бассейном", rate:2500, capacity:12, files:["pool","kuhnya","billiards"], photo:"pool", alt:"Крытый бассейн в помещении", description:"Новый просторный сруб с тёплым крытым бассейном, жаркой парной, большой обеденной зоной и мангалом.", tags:["Тёплый бассейн","Парная","Обеденная зона","Мангал"], hit:true}
 ];
 const byId = id => document.getElementById(id);
 const rub = value => new Intl.NumberFormat("ru-RU").format(value) + " ₽";
@@ -163,14 +608,17 @@ const calcForm = byId("calculator-form");
 byId("catalog").innerHTML = baths.map((bath, index) => `
   <article class="card">
     <div class="photo">
-      <img data-photo="${bath.photo}" alt="${bath.alt}" hidden>
+      <button type="button" class="photo-open" aria-label="Открыть фотографии сруба" aria-haspopup="dialog" disabled><img alt="" hidden></button>
+      <button type="button" class="photo-control back" aria-label="Предыдущее фото">‹</button>
+      <button type="button" class="photo-control forward" aria-label="Следующее фото">›</button>
+      <span class="photo-counter" aria-live="polite"></span>
       <span class="photo-label">Баня №${index + 1} · До ${bath.capacity} гостей</span>
       ${bath.hit ? '<span class="photo-label hit">Хит · Новинка</span>' : ""}
     </div>
     <div class="card-body">
       <h3>${bath.name}</h3><p class="muted">${bath.description}</p>
       <ul class="tags" aria-label="Удобства">${bath.tags.map(tag => "<li>" + tag + "</li>").join("")}</ul>
-      <div class="card-bottom"><div class="price"><small>от</small> <strong>${rub(bath.rate)}</strong><small> / час</small></div><button class="btn outline" type="button" data-book="${index}">Забронировать этот сруб <i data-lucide="arrow-up-right" aria-hidden="true"></i></button></div>
+      <div class="card-bottom"><div class="price"><small>от</small> <strong>${rub(bath.rate)}</strong><small> / час</small></div><button class="btn outline" type="button" data-book="${index}">Забронировать этот сруб <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" aria-hidden="true" class="lucide lucide-arrow-up-right"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></button></div>
     </div>
   </article>`).join("");
 baths.forEach((bath, index) => {
@@ -287,11 +735,10 @@ bookingBath.addEventListener("change", () => { summary.hidden = !estimateBath ||
 document.querySelectorAll("[data-book]").forEach(button => button.addEventListener("click", () => {
   setMenu(false);
   bookingForm.reset();
+  byId("request-status").textContent = "";
+  byId("copy-request").hidden = true;
   phone.setCustomValidity("");
   bookingForm.elements.guest.setCustomValidity("");
-  byId("booking-content").hidden = false;
-  byId("confirmation").hidden = true;
-  dialog.setAttribute("aria-labelledby", "booking-title");
   const fromEstimate = button.dataset.book === "estimate";
   estimateBath = fromEstimate ? calcBath.value : "";
   bookingBath.value = fromEstimate ? estimateBath : button.dataset.book;
@@ -305,107 +752,206 @@ document.querySelectorAll("[data-book]").forEach(button => button.addEventListen
 }));
 const guest = bookingForm.elements.guest;
 guest.addEventListener("input", () => guest.setCustomValidity(""));
-bookingForm.addEventListener("submit", event => {
-  event.preventDefault();
-  updateVisitLimits();
-  guest.setCustomValidity(guest.value.trim() ? "" : "Введите имя.");
-  if (!bookingForm.reportValidity()) return;
-  byId("visit-summary").textContent = bookingBath.selectedOptions[0].text + " · " + visitDate.value.split("-").reverse().join(".") + " в " + visitTime.value + (summary.hidden ? "" : " · " + summary.textContent.split(" · ").at(-1));
-  byId("booking-content").hidden = true;
-  byId("confirmation").hidden = false;
-  dialog.setAttribute("aria-labelledby", "confirmation-title");
-  byId("confirmation-title").focus();
-});
 dialog.querySelector(".close").addEventListener("click", () => dialog.close());
 dialog.addEventListener("click", event => {
   const box = dialog.getBoundingClientRect();
   if (event.target === dialog && (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom)) dialog.close();
 });
-const photoExtensions = ["jpg", "jpeg", "png", "webp"];
+const extensions = ["jpg","jpeg","png","webp"];
 const photoPaths = new Map();
-function resolvePhoto(name) {
-  if (!photoPaths.has(name)) {
-    photoPaths.set(name, new Promise(resolve => {
-      const probe = new Image();
-      let index = 0;
-      function tryNext() {
-        if (index === photoExtensions.length) {
-          resolve(null);
-          return;
-        }
-        const path = "./" + name + "." + photoExtensions[index++];
-        probe.onload = () => resolve(path);
-        probe.onerror = tryNext;
-        probe.src = path;
-      }
-      tryNext();
-    }));
-  }
-  return photoPaths.get(name);
-}
-
-const photos = [
-  {name:"main", caption:"Банный комплекс PRIDE"},
-  ...baths.map((bath, index) => ({name:bath.photo, caption:title(bath, index)})),
-  {name:"billiards", caption:"Игровая зона с бильярдом"}
-];
-const gallery = byId("gallery-grid");
-const lightbox = byId("lightbox");
-const lightboxPhoto = byId("lightbox-photo");
-const lightboxCaption = byId("lightbox-caption");
-const photoPosition = byId("photo-position");
-const prevPhoto = byId("photo-prev");
-const nextPhoto = byId("photo-next");
-const availablePhotos = [];
-let activePhoto = 0;
-
-function showPhoto(index) {
-  activePhoto = (index + availablePhotos.length) % availablePhotos.length;
-  const {caption, path} = availablePhotos[activePhoto];
-  lightboxPhoto.src = path;
-  lightboxPhoto.hidden = false;
-  lightboxCaption.textContent = caption;
-  photoPosition.textContent = (activePhoto + 1) + " / " + availablePhotos.length;
-}
-
-resolvePhoto("main").then(path => {
-  if (path) document.querySelector(".hero").style.setProperty("--hero-photo", 'url("' + path + '")');
-});
-gallery.innerHTML = photos.map(({name, caption}, index) => `
-  <button class="gallery-card" type="button" data-gallery-index="${index}" aria-haspopup="dialog" disabled>
-    <span class="gallery-photo"><img data-photo="${name}" alt="" hidden></span>
-    <span class="gallery-caption">${caption}</span>
-  </button>`).join("");
-document.querySelectorAll("img[data-photo]").forEach(async image => {
-  const path = await resolvePhoto(image.dataset.photo);
-  if (!path) return;
-  image.src = path;
-  image.hidden = false;
-});
-Promise.all(photos.map(async (photo, index) => ({
-  ...photo, index, path:await resolvePhoto(photo.name)
-}))).then(results => {
-  availablePhotos.push(...results.filter(photo => photo.path));
-  availablePhotos.forEach(({index}, position) => {
-    const button = gallery.querySelector('[data-gallery-index="' + index + '"]');
-    button.disabled = false;
-    button.addEventListener("click", () => {
-      showPhoto(position);
-      lightbox.showModal();
-    });
+function probeImage(path) {
+  return new Promise(resolve => {
+    const image = new Image();
+    image.onload = () => resolve(path);
+    image.onerror = () => resolve(null);
+    image.src = path;
   });
-  prevPhoto.disabled = nextPhoto.disabled = availablePhotos.length < 2;
-});
-prevPhoto.addEventListener("click", () => showPhoto(activePhoto - 1));
-nextPhoto.addEventListener("click", () => showPhoto(activePhoto + 1));
-lightbox.querySelector(".lightbox-close").addEventListener("click", () => lightbox.close());
-lightbox.addEventListener("keydown", event => {
+}
+async function resolvePhoto(file) {
+  if (!photoPaths.has(file)) {
+    const candidates = file.startsWith("https://") ? [file] : extensions.map(ext => "./" + file + "." + ext);
+    photoPaths.set(file, (async () => {
+      for (const path of candidates) {
+        const loaded = await probeImage(path);
+        if (loaded) return loaded;
+      }
+      return null;
+    })());
+  }
+  return photoPaths.get(file);
+}
+const extraSlides = [
+  {file:"https://images.unsplash.com/photo-1770573319185-049b29ab0ca9?auto=format&fit=crop&w=1600&q=82",caption:"Деревянная парная"},
+  {file:"https://images.unsplash.com/photo-1731336479432-3eb5fdb3ab1c?auto=format&fit=crop&w=1600&q=82",caption:"Крытый бассейн"}
+];
+function showImage(image, photo, path) {
+  image.src = path;
+  image.alt = photo.caption;
+  image.hidden = false;
+}
+function wrapIndex(index, count) {
+  return (index % count + count) % count;
+}
+async function findSlide(photos, start, direction) {
+  for (let offset = 0; offset < photos.length; offset++) {
+    const index = wrapIndex(start + direction * offset, photos.length);
+    const photo = photos[index];
+    const path = await resolvePhoto(photo.file);
+    if (path) return {index, photo, path};
+  }
+  return null;
+}
+
+const bathsGallery = baths.map((bath, index) => bath.files.map((file, position) => ({
+  file, caption: title(bath, index) + " · фото " + (position + 1)
+})));
+const covers = [
+  {file:"main",caption:"Банный комплекс PRIDE"},
+  ...baths.map((bath, index) => ({file:bath.photo, caption:title(bath, index)})),
+  {file:"billiards",caption:"Игровая зона с бильярдом"}
+];
+const coverFiles = new Set(covers.map(photo => photo.file));
+const galleryPhotos = [...covers, ...bathsGallery.flat().filter(photo => !coverFiles.has(photo.file))];
+const lightbox = byId("lightbox");
+let viewing = [];
+let active = 0;
+let lightboxRequest = 0;
+
+function displaySlide(slide) {
+  active = slide.index;
+  showImage(byId("lightbox-photo"), slide.photo, slide.path);
+  byId("lightbox-caption").textContent = slide.photo.caption;
+  byId("photo-position").textContent = (active + 1) + " / " + viewing.length;
+}
+function openPhotos(photos, slide) {
+  viewing = photos;
+  displaySlide(slide);
+  lightbox.showModal();
+}
+async function stepPhoto(direction) {
+  const request = ++lightboxRequest;
+  const slide = await findSlide(viewing, active + direction, direction);
+  if (slide && lightbox.open && request === lightboxRequest) displaySlide(slide);
+}
+byId("photo-prev").onclick = () => stepPhoto(-1);
+byId("photo-next").onclick = () => stepPhoto(1);
+lightbox.querySelector(".lightbox-close").onclick = () => lightbox.close();
+lightbox.onclose = () => { lightboxRequest++; };
+lightbox.onkeydown = event => {
   if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
     event.preventDefault();
-    showPhoto(activePhoto + (event.key === "ArrowLeft" ? -1 : 1));
+    stepPhoto(event.key === "ArrowLeft" ? -1 : 1);
+  }
+};
+
+document.querySelectorAll("#catalog .photo").forEach((frame, index) => {
+  const photos = index === 3 ? [...bathsGallery[index], ...extraSlides] : bathsGallery[index];
+  const opener = frame.querySelector(".photo-open");
+  const image = opener.querySelector("img");
+  const counter = frame.querySelector(".photo-counter");
+  let current;
+  let pending = 0;
+  async function choose(start, direction) {
+    const request = ++pending;
+    const slide = await findSlide(photos, start, direction);
+    if (!slide || request !== pending) return;
+    current = slide;
+    showImage(image, slide.photo, slide.path);
+    counter.textContent = (slide.index + 1) + " / " + photos.length;
+    opener.disabled = false;
+  }
+  frame.querySelector(".back").onclick = () => { if (current) choose(current.index - 1, -1); };
+  frame.querySelector(".forward").onclick = () => { if (current) choose(current.index + 1, 1); };
+  opener.onclick = () => openPhotos(photos, current);
+  choose(0, 1);
+});
+
+const gallery = byId("gallery-grid");
+let shown = 0;
+function appendPhotos(count) {
+  const end = Math.min(shown + count, galleryPhotos.length);
+  for (let index = shown; index < end; index++) {
+    const photo = galleryPhotos[index];
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "gallery-card";
+    button.setAttribute("aria-haspopup", "dialog");
+    button.innerHTML = '<span class="gallery-photo"><img alt="" hidden></span><span class="gallery-caption"></span>';
+    button.querySelector(".gallery-caption").textContent = photo.caption;
+    button.disabled = true;
+    gallery.append(button);
+    resolvePhoto(photo.file).then(path => {
+      if (!path) { button.hidden = true; return; }
+      const image = button.querySelector("img");
+      image.src = path;
+      image.hidden = false;
+      button.disabled = false;
+      button.onclick = () => openPhotos(galleryPhotos, {index, photo, path});
+    });
+  }
+  shown = end;
+  byId("more-photos").hidden = end === galleryPhotos.length;
+}
+appendPhotos(6);
+byId("more-photos").onclick = () => appendPhotos(12);
+async function loadHero() {
+  const path = await resolvePhoto("main") || await resolvePhoto("1-26");
+  if (path) document.querySelector(".hero").style.setProperty("--hero-photo", 'url("' + path + '")');
+}
+loadHero();
+resolvePhoto("billiards").then(path => {
+  if (path) document.querySelector(".game-room img").src = path;
+});
+
+const requestStatus = byId("request-status");
+bookingForm.addEventListener("input", () => {
+  requestStatus.textContent = "";
+  byId("copy-request").hidden = true;
+});
+bookingForm.addEventListener("submit", async event => {
+  event.preventDefault();
+  updateVisitLimits();
+  guest.setCustomValidity(guest.value.trim() ? "" : "Введите имя.");
+  if (!bookingForm.reportValidity()) return;
+  const channel = event.submitter?.value;
+  if (!channel) return;
+  const index = Number(bookingBath.value);
+  const quote = summary.hidden
+    ? title(baths[index], index) + " · " + rub(baths[index].rate) + "/час"
+    : summary.textContent;
+  const plainMsg = [
+    "Здравствуйте! Хочу забронировать баню в комплексе PRIDE.",
+    "Имя: " + guest.value.trim(),
+    "Телефон: " + phone.value,
+    "Сруб и расчёт: " + quote,
+    "Дата и время: " + visitDate.value.split("-").reverse().join(".") + " в " + visitTime.value + " по Салавату"
+  ].join("\n");
+  const encodedMsg = encodeURIComponent(plainMsg);
+  if (channel === "whatsapp") {
+    window.open("https://wa.me/" + BOOKING_CONFIG.phoneRaw + "?text=" + encodedMsg, "_blank", "noopener");
+  } else if (channel === "telegram") {
+    window.open("https://t.me/" + BOOKING_CONFIG.telegramTarget + "?text=" + encodedMsg, "_blank", "noopener");
+  } else if (channel === "max") {
+    const copyRequest = byId("copy-request");
+    const copied = navigator.clipboard?.writeText(plainMsg);
+    window.open(BOOKING_CONFIG.maxProfileUrl, "_blank", "noopener");
+    try {
+      if (!copied) throw new Error("Clipboard unavailable");
+      await copied;
+      copyRequest.hidden = true;
+      requestStatus.textContent = "Текст заявки скопирован! Вставьте его в чат MAX";
+    } catch {
+      requestStatus.textContent = "Скопируйте текст заявки и вставьте его в чат MAX.";
+      copyRequest.value = plainMsg;
+      copyRequest.hidden = false;
+      copyRequest.focus();
+      copyRequest.select();
+    }
+    requestStatus.scrollIntoView({block:"nearest"});
   }
 });
-window.addEventListener("DOMContentLoaded", () => window.lucide?.createIcons({attrs:{"aria-hidden":"true"}}));
+
 </script>
-</body>
-</html>
+
+
+</body></html>
